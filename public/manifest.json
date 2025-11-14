@@ -1,0 +1,22 @@
+{
+  "short_name": "Salud 910",
+  "name": "Portal de Salud Colectiva 910",
+  "description": "Tu portal para gestionar tu póliza de seguro médico colectivo.",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#003366",
+  "background_color": "#f0f4f8"
+}
+
