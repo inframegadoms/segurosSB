@@ -149,7 +149,7 @@ const App: React.FC = () => {
             case 'login': // Fallback in case state is weird
                  return <LoginPage onLogin={handleLogin} />;
             default:
-                return <DashboardPage user={user} onNavigate={handleNavigate} settings={defaultSettings} />;
+                return <DashboardPage user={user} onNavigate={handleNavigate} onLogout={handleLogout} settings={defaultSettings} />;
         }
     };
     

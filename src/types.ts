@@ -15,6 +15,7 @@ export type Page =
 
 export interface Asegurado {
   // Columnas para la App
+  id?: string;
   email?: string;
   password?: string;
   rfc?: string;

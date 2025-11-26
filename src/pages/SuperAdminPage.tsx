@@ -969,7 +969,7 @@ const SuperAdminPage: React.FC<SuperAdminPageProps> = ({ onNavigate, onLogout })
                   </thead>
                   <tbody className="divide-y divide-gray-200">
                     {asegurados.map((asegurado) => (
-                      <tr key={asegurado.email || asegurado.id}>
+                      <tr key={asegurado.id || asegurado.email || 'unknown'}>
                         <td className="px-4 py-3 text-sm">{asegurado.email || '-'}</td>
                         <td className="px-4 py-3 text-sm">
                           {`${asegurado.Nombre || ''} ${asegurado.ApellidoPaterno || ''} ${asegurado.ApellidoMaterno || ''}`.trim()}
@@ -987,7 +987,7 @@ const SuperAdminPage: React.FC<SuperAdminPageProps> = ({ onNavigate, onLogout })
                               <PencilIcon className="w-5 h-5" />
                             </button>
                             <button
-                              onClick={() => handleDeleteAsegurado(asegurado.id || '', asegurado.email)}
+                              onClick={() => handleDeleteAsegurado(asegurado.id || asegurado.email || '', asegurado.email)}
                               className="text-red-600 hover:text-red-800"
                               title="Eliminar"
                             >

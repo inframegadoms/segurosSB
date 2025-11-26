@@ -92,7 +92,7 @@ const DocumentVaultPage: React.FC<DocumentVaultPageProps> = ({ user, onNavigate 
             return <p className="text-center text-gray-500 py-4">Buscando documentos...</p>;
         }
 
-        if (error || (urls && !urls.certificateUrl && !urls.conditionsUrl && !urls.endorsementUrl)) {
+        if (error || !urls || (!urls.certificateUrl && !urls.conditionsUrl && !urls.endorsementUrl)) {
             return renderNoDocumentsFound();
         }
 
